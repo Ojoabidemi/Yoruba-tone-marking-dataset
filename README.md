@@ -1,1 +1,1 @@
-# Yoruba-tone-marking-dataset
+This dataset consists of prompt-completion pairs designed for Yoruba language tone correction. Each sample provides a Yoruba word written without proper diacritics as the prompt and the correctly accented version as the completion. The content focuses on mapping unmarked vowels to their appropriate high, mid, or low tones to improve orthographic accuracy.
